@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Lab2 系统时钟和多线程交互:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Lab2__jar</output-path>
+    <root id="archive" name="Lab2 系统时钟和多线程交互.jar">
+      <element id="module-output" name="Lab2 系统时钟和多线程交互" />
+    </root>
+  </artifact>
+</component>
